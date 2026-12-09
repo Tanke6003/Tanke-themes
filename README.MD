@@ -1,6 +1,8 @@
 # Tanke Themes
 
-A collection of carefully crafted dark themes for Visual Studio Code — from deep oceanic blues to neon purples and full cyberpunk aesthetics.
+A collection of five carefully crafted dark themes for Visual Studio Code — from deep oceanic blues to neon purples, sunset pinks and full cyberpunk aesthetics.
+
+Every theme shows up in the theme picker as **Tanke: _name_**, so typing `Tanke` lists the whole collection.
 
 ---
 
@@ -8,50 +10,61 @@ A collection of carefully crafted dark themes for Visual Studio Code — from de
 
 ### Abyss Blue
 
-A deep, oceanic dark theme built on rich navy tones. Blue functions, lavender keywords, and steel-grey variables create a calm yet precise environment for long coding sessions.
+![Abyss Blue preview](images/previews/abyss-blue.png)
 
-| Element    | Color        |
-|------------|--------------|
-| Background | Deep navy    |
+A deep, oceanic dark theme built on rich navy tones. Blue functions, lavender keywords, dusty-rose variables and amber types create a calm yet precise environment for long coding sessions.
+
+| Element    | Color         |
+|------------|---------------|
+| Background | Deep navy     |
 | Keywords   | Soft lavender |
 | Functions  | Electric blue |
 | Strings    | Ice cyan      |
 | Types      | Warm amber    |
+| Variables  | Dusty rose    |
 | Cursor     | Electric blue |
 
 ---
 
 ### Velvet Amethyst
 
-A soft purple theme with lavender strings and warm amber constants. Brackets glow in golden yellow. Balanced contrast makes it easy on the eyes across long sessions.
+![Velvet Amethyst preview](images/previews/velvet-amethyst.png)
 
-| Element    | Color         |
-|------------|---------------|
-| Background | Deep purple   |
-| Keywords   | Hot pink      |
+A soft purple theme with lavender strings and warm gold constants. Brackets glow in golden yellow. Balanced contrast makes it easy on the eyes across long sessions.
+
+| Element    | Color           |
+|------------|-----------------|
+| Background | Deep purple     |
+| Keywords   | Hot pink        |
 | Functions  | Periwinkle blue |
-| Strings    | Soft lavender |
-| Constants  | Warm gold     |
-| Cursor     | Hot pink      |
+| Strings    | Soft lavender   |
+| Types      | Violet          |
+| Constants  | Warm gold       |
+| Brackets   | Golden yellow   |
+| Cursor     | Hot pink        |
 
 ---
 
 ### Neon Lilac
 
+![Neon Lilac preview](images/previews/neon-lilac.png)
+
 A dark violet theme with vivid neon pink accents. Designed for synthwave aesthetics — glowing cursor, bright bracket highlights, and high-contrast token colors.
 
-| Element    | Color           |
-|------------|-----------------|
-| Background | Dark violet     |
-| Keywords   | Neon pink       |
-| Functions  | Lilac purple    |
-| Strings    | Sky blue        |
-| Types      | Amber gold      |
-| Cursor     | Neon pink       |
+| Element    | Color        |
+|------------|--------------|
+| Background | Dark violet  |
+| Keywords   | Neon pink    |
+| Functions  | Lilac purple |
+| Strings    | Sky blue     |
+| Types      | Amber gold   |
+| Cursor     | Neon pink    |
 
 ---
 
 ### Cyber Void
+
+![Cyber Void preview](images/previews/cyber-void.png)
 
 Full cyberpunk aesthetic. Near-black void background with electric cyan functions, hot magenta keywords, neon lime strings, and golden operators. Maximum contrast, maximum impact.
 
@@ -63,7 +76,26 @@ Full cyberpunk aesthetic. Near-black void background with electric cyan function
 | Strings    | Neon lime green |
 | Operators  | Neon gold       |
 | Types      | Neon teal-mint  |
+| Comments   | Steel blue      |
 | Cursor     | Hot magenta     |
+
+---
+
+### Rose Dusk
+
+![Rose Dusk preview](images/previews/rose-dusk.png)
+
+A warm, sunset-inspired theme over a deep wine background. Hot pink keywords lead the way, with lavender functions, mint strings, golden types and coral constants keeping every token easy to tell apart.
+
+| Element    | Color         |
+|------------|---------------|
+| Background | Deep wine     |
+| Keywords   | Hot pink      |
+| Functions  | Soft lavender |
+| Strings    | Mint          |
+| Types      | Gold          |
+| Constants  | Coral         |
+| Cursor     | Hot pink      |
 
 ---
 
@@ -71,11 +103,11 @@ Full cyberpunk aesthetic. Near-black void background with electric cyan function
 
 ### From a `.vsix` file
 
-1. Download **[tanke-themes-0.1.0.vsix](https://github.com/Tanke6003/Tanke-themes/releases/latest)** from the releases page
+1. Download **tanke-themes-1.0.0.vsix** from the [releases page](https://github.com/Tanke6003/Tanke-themes/releases/latest)
 2. Install it with:
 
 ```bash
-code --install-extension tanke-themes-0.1.0.vsix
+code --install-extension tanke-themes-1.0.0.vsix
 ```
 
 Or drag and drop the `.vsix` file directly into VS Code.
@@ -84,7 +116,9 @@ Or drag and drop the `.vsix` file directly into VS Code.
 
 1. Open the Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`)
 2. Type `Preferences: Color Theme`
-3. Select one of: **Abyss Blue**, **Velvet Amethyst**, **Neon Lilac**, or **Cyber Void**
+3. Type `Tanke` and pick one of: **Tanke: Abyss Blue**, **Tanke: Velvet Amethyst**, **Tanke: Neon Lilac**, **Tanke: Cyber Void** or **Tanke: Rose Dusk**
+
+Upgrading from 0.x keeps your current selection: the theme ids in `settings.json` did not change.
 
 ---
 
@@ -96,6 +130,16 @@ Requires [vsce](https://github.com/microsoft/vscode-vsce):
 npm install -g @vscode/vsce
 vsce package
 ```
+
+### Regenerating the preview images
+
+The previews and the icon are generated from the theme files. After changing a color, run:
+
+```bash
+node scripts/render-images.js
+```
+
+It needs Microsoft Edge or Google Chrome installed (set `BROWSER_PATH` to use another Chromium-based browser).
 
 ---
 

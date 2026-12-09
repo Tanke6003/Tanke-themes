@@ -1,46 +1,56 @@
 {
   "name": "tanke-themes",
   "displayName": "Tanke Themes",
-  "description": "A collection of carefully crafted dark themes — deep blues, neon purples, and full cyberpunk aesthetics.",
-  "version": "0.2.0",
+  "description": "A collection of carefully crafted dark themes — deep blues, neon purples, rose pinks, and full cyberpunk aesthetics.",
+  "version": "1.0.0",
   "publisher": "tanke6003",
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#151021",
+    "theme": "dark"
+  },
   "engines": {
     "vscode": "^1.50.0"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/tanke6003/mich-themes"
+    "url": "https://github.com/Tanke6003/Tanke-themes"
   },
   "categories": ["Themes"],
   "contributes": {
     "themes": [
       {
-        "label": "Abyss Blue",
+        "id": "Abyss Blue",
+        "label": "Tanke: Abyss Blue",
         "uiTheme": "vs-dark",
         "path": "./themes/abyss-blue-color-theme.json"
       },
       {
-        "label": "Velvet Amethyst",
+        "id": "Velvet Amethyst",
+        "label": "Tanke: Velvet Amethyst",
         "uiTheme": "vs-dark",
         "path": "./themes/velvet-amethyst-color-theme.json"
       },
       {
-        "label": "Neon Lilac",
+        "id": "Neon Lilac",
+        "label": "Tanke: Neon Lilac",
         "uiTheme": "vs-dark",
         "path": "./themes/neon-lilac-color-theme.json"
       },
       {
-        "label": "Cyber Void",
+        "id": "Cyber Void",
+        "label": "Tanke: Cyber Void",
         "uiTheme": "vs-dark",
         "path": "./themes/cyber-void-color-theme.json"
       },
       {
-        "label": "Rose Dusk",
+        "id": "Rose Dusk",
+        "label": "Tanke: Rose Dusk",
         "uiTheme": "vs-dark",
         "path": "./themes/rose-dusk-color-theme.json"
       }
     ]
   },
   "license": "MIT",
-  "keywords": ["theme", "dark", "purple", "blue", "cyberpunk", "neon", "VSCode"]
+  "keywords": ["theme", "dark", "purple", "blue", "pink", "cyberpunk", "neon", "tanke", "VSCode"]
 }
