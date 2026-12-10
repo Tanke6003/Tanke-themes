@@ -60,7 +60,8 @@ function makeResolver(theme) {
       const v = sem[semType] ?? sem[type];
       if (v) style = { ...style, ...(typeof v === 'string' ? { foreground: v } : v) };
     }
-    return { color: style.foreground || fg, italic: /italic/.test(style.fontStyle || '') };
+    const fontStyle = style.fontStyle || '';
+    return { color: style.foreground || fg, italic: /italic/.test(fontStyle), bold: /bold/.test(fontStyle) };
   };
 }
 
@@ -121,8 +122,8 @@ function renderCode(theme, name) {
   const guide = c['editorIndentGuide.background'] || '#404040';
   const guideActive = c['editorIndentGuide.activeBackground'] || guide;
   let depth = 0;
-  const span = (text, { color, italic }) =>
-    `<span style="color:${color}${italic ? ';font-style:italic' : ''}">${esc(text)}</span>`;
+  const span = (text, { color, italic, bold }) =>
+    `<span style="color:${color}${italic ? ';font-style:italic' : ''}${bold ? ';font-weight:bold' : ''}">${esc(text)}</span>`;
 
   return sample(name).map((line, idx) => {
     const n = idx + 1;
@@ -311,6 +312,7 @@ const ICON_ACCENTS = [
   '#A78BFA', // Velvet Amethyst
   '#FF6FB5', // Neon Lilac
   '#FF8C6B', // Rose Dusk
+  '#B0B0B0', // Ash Noir
 ];
 
 const browser = findBrowser();

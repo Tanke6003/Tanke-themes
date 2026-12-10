@@ -1,8 +1,8 @@
 {
   "name": "tanke-themes",
   "displayName": "Tanke Themes",
-  "description": "A collection of carefully crafted dark themes — deep blues, neon purples, rose pinks, and full cyberpunk aesthetics.",
-  "version": "1.0.0",
+  "description": "A collection of carefully crafted dark themes — deep blues, neon purples, rose pinks, full cyberpunk aesthetics and pure grayscale.",
+  "version": "1.1.0",
   "publisher": "tanke6003",
   "icon": "images/icon.png",
   "galleryBanner": {
@@ -48,9 +48,15 @@
         "label": "Tanke: Rose Dusk",
         "uiTheme": "vs-dark",
         "path": "./themes/rose-dusk-color-theme.json"
+      },
+      {
+        "id": "Ash Noir",
+        "label": "Tanke: Ash Noir",
+        "uiTheme": "vs-dark",
+        "path": "./themes/ash-noir-color-theme.json"
       }
     ]
   },
   "license": "MIT",
-  "keywords": ["theme", "dark", "purple", "blue", "pink", "cyberpunk", "neon", "tanke", "VSCode"]
+  "keywords": ["theme", "dark", "purple", "blue", "pink", "cyberpunk", "neon", "grayscale", "monochrome", "tanke", "VSCode"]
 }

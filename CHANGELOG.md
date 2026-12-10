@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0
+
+### Added
+
+- Ash Noir: a pure grayscale theme. Errors, git status, diffs and the terminal are gray too; tokens are told apart by brightness, bold and italic.
+
 ## 1.0.0
 
 ### Added

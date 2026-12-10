@@ -1,6 +1,6 @@
 # Tanke Themes
 
-A collection of five carefully crafted dark themes for Visual Studio Code — from deep oceanic blues to neon purples, sunset pinks and full cyberpunk aesthetics.
+A collection of six carefully crafted dark themes for Visual Studio Code — from deep oceanic blues to neon purples, sunset pinks, full cyberpunk aesthetics and pure grayscale.
 
 Every theme shows up in the theme picker as **Tanke: _name_**, so typing `Tanke` lists the whole collection.
 
@@ -99,15 +99,34 @@ A warm, sunset-inspired theme over a deep wine background. Hot pink keywords lea
 
 ---
 
+### Ash Noir
+
+![Ash Noir preview](images/previews/ash-noir.png)
+
+Pure grayscale, with no color at all: not in errors, not in git status, not in the terminal. Tokens are told apart by brightness and weight: white functions, bold off-white types, bold gray keywords, light gray strings and dim italic comments. Nothing on screen competes with the code.
+
+| Element    | Color                  |
+|------------|------------------------|
+| Background | Charcoal black         |
+| Keywords   | Mid gray, bold         |
+| Functions  | Pure white             |
+| Strings    | Light gray             |
+| Types      | Off-white, bold        |
+| Parameters | Silver, italic         |
+| Comments   | Dim gray, italic       |
+| Cursor     | Pure white             |
+
+---
+
 ## Installation
 
 ### From a `.vsix` file
 
-1. Download **tanke-themes-1.0.0.vsix** from the [releases page](https://github.com/Tanke6003/Tanke-themes/releases/latest)
+1. Download **tanke-themes-1.1.0.vsix** from the [releases page](https://github.com/Tanke6003/Tanke-themes/releases/latest)
 2. Install it with:
 
 ```bash
-code --install-extension tanke-themes-1.0.0.vsix
+code --install-extension tanke-themes-1.1.0.vsix
 ```
 
 Or drag and drop the `.vsix` file directly into VS Code.
@@ -116,7 +135,7 @@ Or drag and drop the `.vsix` file directly into VS Code.
 
 1. Open the Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`)
 2. Type `Preferences: Color Theme`
-3. Type `Tanke` and pick one of: **Tanke: Abyss Blue**, **Tanke: Velvet Amethyst**, **Tanke: Neon Lilac**, **Tanke: Cyber Void** or **Tanke: Rose Dusk**
+3. Type `Tanke` and pick one of: **Tanke: Abyss Blue**, **Tanke: Velvet Amethyst**, **Tanke: Neon Lilac**, **Tanke: Cyber Void**, **Tanke: Rose Dusk** or **Tanke: Ash Noir**
 
 Upgrading from 0.x keeps your current selection: the theme ids in `settings.json` did not change.
 
